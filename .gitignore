@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Java / Maven
+target/
+**/target/
+*.log
+*.tmp
+*.bak
+*.swp
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+.history/
+
+# Node
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Docker
+docker-compose.override.yml
+
+# OS generated
+Thumbs.db
+
+# Application specific
+frontend/dist/
+backend/*.log
